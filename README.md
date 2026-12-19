@@ -1,75 +1,29 @@
-<h1 align="center">Adnan Hossain</h1>
+# Adnan Hossain
 
-<p align="center">
-  <strong>Embedded systems · Applied machine learning · Developer tools</strong><br>
-  Undergraduate at The City College of New York, focused on computer science.<br>
-  Building software that connects sensing, intelligence, and real-world systems.
-</p>
+**Embedded systems · Wearable interfaces · Applied machine learning**  
+New York City · Computer Science and Information Security at John Jay College, CUNY · [LinkedIn](https://www.linkedin.com/in/adnan-hossain-5a6425248/)
 
-<p align="center">
-  <a href="https://github.com/lainx06?tab=repositories">Projects</a>
-  &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/adnan-hossain-5a6425248">LinkedIn</a>
-</p>
+I want to build devices that turn human movement into useful controls. I’m especially interested in what happens between reading a sensor and deciding how a machine should respond.
 
----
+During my **AFRL/CUNY internship**, I studied how hardware constraints affect hand gesture recognition from muscle signals across recording sessions. The [embedded C++ implementation](https://github.com/lainx06/emg-gesture-classifier) used **479 bytes of SRAM** on an ATmega328P and matched the Python reference on **666 of 666 test cases**. Our manuscript is under review.
 
-### About
+## Lain Systems
 
-I'm interested in how intelligent systems work from end to end: acquiring a signal, processing it, running a model, and verifying the result.
+I use **Lain Systems** as the name for my independent engineering projects. My favorite part of a build is finding a failure that the first test missed.
 
-During my **AFRL/CUNY research internship**, I worked on low-cost muscle-signal intent recognition, combining Python signal processing and machine learning with embedded C++ inference. I enjoy turning experiments into working systems and understanding where they fail.
+| Project | What I tested |
+| --- | --- |
+| [RING3](https://github.com/lainx06/RING3) | Can a kernel limit an AI agent’s access to a physical fan and servo? Across 12 attempts to exceed policy, no out-of-policy action occurred. |
+| [Brakepoint](https://github.com/lainx06/brakepoint) | In QNX emulation, a controller passed every motion check while silently losing required logs. [Replay](https://lainx06.github.io/brakepoint/evidence/T-20/hero/hero.html) |
+| [Hexorcist](https://github.com/lainx06/Hexorcist) | All eight AI-written traffic-light programs tested briefly activated WALK and DON’T WALK together. [Try the firmware tester](https://lainx06.github.io/Hexorcist/) |
+| [ATLAS](https://github.com/lainx06/ATLAS) | An evaluation auditor caught all eight assessable leakage violations across four development projects. [Demo](https://atlas-audit.streamlit.app/) |
 
-My long-term goal is to build a company and research lab developing useful technology across AI, robotics, and embedded systems.
+I design the experiments, direct AI-assisted implementation and check results against reference outputs, hardware behavior or recorded traces.
 
-### Selected work
+## On my workbench
 
-#### [Muscle-signal intent recognition · AFRL/CUNY research](https://github.com/lainx06/emg-gesture-classifier)
+- **Learning C** through CS50, currently working on algorithms.
+- **Next prototype** — an STM32 board and a forearm sensor to control an object on screen. The first goal is to map one deliberate movement to one repeatable action.
+- **[Local AI Lab](https://github.com/lainx06/local-ai-lab)** — testing how accurately a local model can explain controller behavior when C handles the calculations.
 
-Developed a low-cost sEMG intent-recognition system and implemented inference on an **ATmega328P**.
-
-- Verified that the embedded implementation matched the Python reference across **666 test cases**.
-- Embedded implementation used **479 B of SRAM** and **10,374 B of flash**.
-- Investigated the effects of electrode placement and changes across recording sessions.
-
-`Embedded C++` `Python` `Signal processing` `Machine learning`
-
-#### [Hardware-in-the-Loop Telemetry Pipeline](https://github.com/lainx06/hil-telemetry-pipeline)
-
-Built a distance-telemetry pipeline connecting an **HC-SR04 sensor**, Arduino firmware, and a live Python dashboard.
-
-`Arduino` `C++` `Python` `Streamlit`
-
-#### [Urban Longevity Dashboard](https://github.com/lainx06/urban-longevity-dashboard)
-
-Analyzed **64,488 NYC street trees** to identify canopy gaps and generate planting recommendations.
-
-**Third place — CUNY Civic Tech Data Hackathon at Baruch College.** Led a team developing the dashboard using NYC street-tree data.
-
-`Python` `Pandas` `Plotly` `Streamlit` `Geospatial analysis`
-
-### Currently building
-
-**ATLAS — Experimental Verification Workspace** · In development
-
-Building a workspace to help developers examine whether an ML evaluation supports its intended deployment claim. The project combines executable evaluation checks with model-assisted investigation and proposed code changes.
-
-The goal: make evaluation problems easier to reproduce, inspect, and correct, with evidence behind each finding.
-
-### Technologies I work with
-
-| Area | Technologies |
-| :--- | :--- |
-| Programming | Python, C++ |
-| Embedded systems | Arduino, ATmega328P, sensor integration |
-| Data & machine learning | NumPy, Pandas, scikit-learn, signal processing |
-| Interfaces & visualization | Streamlit, Plotly |
-| Development | Git, GitHub, VS Code |
-
----
-
-<p align="center">
-  Interested in embedded software, applied AI, robotics, and research opportunities.<br>
-  <a href="https://linkedin.com/in/adnan-hossain-5a6425248">Connect on LinkedIn</a>
-</p>
-
+I’m interested in embedded software, robotics and applied ML internships. [Get in touch on LinkedIn](https://www.linkedin.com/in/adnan-hossain-5a6425248/).
