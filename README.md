@@ -1,29 +1,31 @@
 # Adnan Hossain
 
 **Embedded systems · Wearable interfaces · Applied machine learning**  
-New York City · Computer Science and Information Security at John Jay College, CUNY · [LinkedIn](https://www.linkedin.com/in/adnan-hossain-5a6425248/)
+New York City · Computer Science and Information Security at John Jay College, CUNY
 
-I want to build devices that turn human movement into useful controls. I’m especially interested in what happens between reading a sensor and deciding how a machine should respond.
+[**Explore Lain Systems ↗**](https://lainsystems.dev/) · [Engineering notebook](https://lainsystems.dev/writing/) · [Résumé](https://lainsystems.dev/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/adnan-hossain-5a6425248/)
 
-During my **AFRL/CUNY internship**, I studied how hardware constraints affect hand gesture recognition from muscle signals across recording sessions. The [embedded C++ implementation](https://github.com/lainx06/emg-gesture-classifier) used **479 bytes of SRAM** on an ATmega328P and matched the Python reference on **666 of 666 test cases**. Our manuscript is under review.
+[![AH-01, my interactive workstation with a CRT display showing the RING3 demo](https://lainsystems.dev/share.webp)](https://lainsystems.dev/)
 
-## Lain Systems
+I want to build devices that turn human movement into useful controls. During my AFRL/CUNY internship, I studied how well a wearable can recognize hand gestures from muscle signals across recording sessions. I tested [embedded C++ inference](https://github.com/lainx06/emg-gesture-classifier) against a Python reference on an ATmega328P. [Our manuscript is under review.](https://lainsystems.dev/research/)
 
-I use **Lain Systems** as the name for my independent engineering projects. My favorite part of a build is finding a failure that the first test missed.
+## On the test bench
 
-| Project | What I tested |
-| --- | --- |
-| [RING3](https://github.com/lainx06/RING3) | Can a kernel limit an AI agent’s access to a physical fan and servo? Across 12 attempts to exceed policy, no out-of-policy action occurred. |
-| [Brakepoint](https://github.com/lainx06/brakepoint) | In QNX emulation, a controller passed every motion check while silently losing required logs. [Replay](https://lainx06.github.io/brakepoint/evidence/T-20/hero/hero.html) |
-| [Hexorcist](https://github.com/lainx06/Hexorcist) | All eight AI-written traffic-light programs tested briefly activated WALK and DON’T WALK together. [Try the firmware tester](https://lainx06.github.io/Hexorcist/) |
-| [ATLAS](https://github.com/lainx06/ATLAS) | An evaluation auditor caught all eight assessable leakage violations across four development projects. [Demo](https://atlas-audit.streamlit.app/) |
+**Lain Systems** is where I document my independent engineering work. Turn the [AH-01 dial](https://lainsystems.dev/) to try six interactive demonstrations, or jump straight into a case study.
 
-I design the experiments, direct AI-assisted implementation and check results against reference outputs, hardware behavior or recorded traces.
+| Case study | What I found | Code |
+| --- | --- | --- |
+| [Brakepoint](https://lainsystems.dev/projects/brakepoint/) | A simulated robot stopped correctly while its controller lost required logs. [Replay the QNX test](https://lainx06.github.io/brakepoint/evidence/T-20/hero/hero.html) | [Repo](https://github.com/lainx06/brakepoint) |
+| [Hexorcist](https://lainsystems.dev/projects/hexorcist/) | All eight AI-written traffic-light programs briefly activated WALK and DON’T WALK together. [Try the tester](https://lainx06.github.io/Hexorcist/) | [Repo](https://github.com/lainx06/Hexorcist) |
+| [RING3](https://lainsystems.dev/projects/ring3/) | In 12 trials, no agent action exceeded the kernel’s permissions for the fan and servo. | [Repo](https://github.com/lainx06/RING3) |
+| [ATLAS](https://lainsystems.dev/projects/atlas/) | The auditor detected all eight assessable data leaks across four development projects. [Try the demo](https://atlas-audit.streamlit.app/) | [Repo](https://github.com/lainx06/ATLAS) |
 
-## On my workbench
+I design the experiments, direct implementation with AI coding agents and check results against reference outputs, hardware behavior or recorded traces.
 
-- **Learning C** through CS50, currently working on algorithms.
-- **Next prototype** — an STM32 board and a forearm sensor to control an object on screen. The first goal is to map one deliberate movement to one repeatable action.
-- **[Local AI Lab](https://github.com/lainx06/local-ai-lab)** — testing how accurately a local model can explain controller behavior when C handles the calculations.
+## What I’m learning
+
+I’m studying C through CS50 and planning an [STM32 forearm interface](https://lainsystems.dev/laboratory/). My first goal is to map one deliberate movement to one repeatable action on screen.
+
+I’m also testing how accurately a local model can explain controller behavior when C handles the calculations. [Read the methodology](https://lainsystems.dev/writing/).
 
 I’m interested in embedded software, robotics and applied ML internships. [Get in touch on LinkedIn](https://www.linkedin.com/in/adnan-hossain-5a6425248/).
